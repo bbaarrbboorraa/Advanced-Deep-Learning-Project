@@ -1,1 +1,3 @@
-test
+In this project, the training dynamics of word similarity judgements in large language models were explored. The provided notebook runs with the 3TT data (Borghesani, V., Armoza, J., Hebart, M. N., Bellec, P., & Brambati, S. M. (2023). The three terms task - an open benchmark to compare human and artificial semantic representations. Scientific Data, 10(1). https://doi.org/10.1038/s41597-023-02015-3), which can be downloaded here: https://osf.io/at8cs/files/c32xj.
+
+To be able to run the code without having to wait for all the embeddings to be extracted, the extracted embeddings are available here: https://drive.google.com/drive/folders/14iukoXdbrg86LPm6Vb31sNUTWc2Zsaim?usp=sharing.
